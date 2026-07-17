@@ -1,4 +1,4 @@
-# HW5 — Flask + SQLAlchemy + Flask-Migrate (Categories)
+# Flask Categories API — SQLAlchemy + Flask-Migrate
 
 Minimal ready-to-run project that adds a **Category** model and `category_id` FK to **Question**.
 
